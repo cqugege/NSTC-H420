@@ -1,0 +1,26 @@
+{
+  "domains": [
+    "American_trains",
+    "American_tram",
+    "British_trains",
+    "British_tramway",
+    "Chinese_loco",
+    "body_img",
+    "cjdc",
+    "gsdc",
+    "hct",
+    "lphc",
+    "pylk",
+    "tklk"
+  ],
+  "k_list": [
+    1,
+    2,
+    4,
+    8,
+    11
+  ],
+  "n_features_nstc": 55,
+  "seed": 20261222,
+  "elapsed_sec": 303.531001329422
+}

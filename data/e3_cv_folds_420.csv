@@ -1,0 +1,421 @@
+﻿patch_id,image_id,domain,level,fold
+S0001,American_trains(36)_IQA_Experiment.csv,American_trains,1,2
+S0002,American_trains(60)_IQA_Experiment.csv,American_trains,1,3
+S0003,American_trains(28)_IQA_Experiment.csv,American_trains,1,4
+S0004,American_trains(12)_IQA_Experiment.csv,American_trains,1,1
+S0005,American_trains(84)_IQA_Experiment.csv,American_trains,1,3
+S0006,American_trains(53)_IQA_Experiment.csv,American_trains,1,1
+S0007,American_trains(69)_IQA_Experiment.csv,American_trains,1,4
+S0008,American_trains(15)_IQA_Experiment.csv,American_trains,2,2
+S0009,American_trains(5)_IQA_Experiment.csv,American_trains,2,3
+S0010,American_trains(70)_IQA_Experiment.csv,American_trains,2,0
+S0011,American_trains(54)_IQA_Experiment.csv,American_trains,2,0
+S0012,American_trains(46)_IQA_Experiment.csv,American_trains,2,2
+S0013,American_trains(65)_IQA_Experiment.csv,American_trains,2,2
+S0014,American_trains(14)_IQA_Experiment.csv,American_trains,2,1
+S0015,American_trains(47)_IQA_Experiment.csv,American_trains,3,3
+S0016,American_trains(19)_IQA_Experiment.csv,American_trains,3,4
+S0017,American_trains(68)_IQA_Experiment.csv,American_trains,3,4
+S0018,American_trains(85)_IQA_Experiment.csv,American_trains,3,4
+S0019,American_trains(45)_IQA_Experiment.csv,American_trains,3,2
+S0020,American_trains(72)_IQA_Experiment.csv,American_trains,3,1
+S0021,American_trains(77)_IQA_Experiment.csv,American_trains,3,0
+S0022,American_trains(7)_IQA_Experiment.csv,American_trains,4,3
+S0023,American_trains(20)_IQA_Experiment.csv,American_trains,4,1
+S0024,American_trains(34)_IQA_Experiment.csv,American_trains,4,3
+S0025,American_trains(83)_IQA_Experiment.csv,American_trains,4,2
+S0026,American_trains(17)_IQA_Experiment.csv,American_trains,4,3
+S0027,American_trains(35)_IQA_Experiment.csv,American_trains,4,0
+S0028,American_trains(66)_IQA_Experiment.csv,American_trains,4,0
+S0029,American_trains(38)_IQA_Experiment.csv,American_trains,5,4
+S0030,American_trains(42)_IQA_Experiment.csv,American_trains,5,0
+S0031,American_trains(9)_IQA_Experiment.csv,American_trains,5,2
+S0032,American_trains(61)_IQA_Experiment.csv,American_trains,5,4
+S0033,American_trains(10)_IQA_Experiment.csv,American_trains,5,0
+S0034,American_trains(25)_IQA_Experiment.csv,American_trains,5,1
+S0035,American_trains(59)_IQA_Experiment.csv,American_trains,5,1
+S0036,American_tram (6)_IQA_Experiment.csv,American_tram,1,3
+S0037,American_tram (9)_IQA_Experiment.csv,American_tram,1,2
+S0038,American_tram (36)_IQA_Experiment.csv,American_tram,1,4
+S0039,American_tram (50)_IQA_Experiment.csv,American_tram,1,3
+S0040,American_tram (41)_IQA_Experiment.csv,American_tram,1,2
+S0041,American_tram (33)_IQA_Experiment.csv,American_tram,1,2
+S0042,American_tram (35)_IQA_Experiment.csv,American_tram,1,3
+S0043,American_tram (46)_IQA_Experiment.csv,American_tram,2,2
+S0044,American_tram (11)_IQA_Experiment.csv,American_tram,2,1
+S0045,American_tram (2)_IQA_Experiment.csv,American_tram,2,3
+S0046,American_tram (37)_IQA_Experiment.csv,American_tram,2,1
+S0047,American_tram (21)_IQA_Experiment.csv,American_tram,2,3
+S0048,American_tram (48)_IQA_Experiment.csv,American_tram,2,4
+S0049,American_tram (8)_IQA_Experiment.csv,American_tram,2,1
+S0050,American_tram (40)_IQA_Experiment.csv,American_tram,3,0
+S0051,American_tram (26)_IQA_Experiment.csv,American_tram,3,0
+S0052,American_tram (39)_IQA_Experiment.csv,American_tram,3,1
+S0053,American_tram (3)_IQA_Experiment.csv,American_tram,3,4
+S0054,American_tram (4)_IQA_Experiment.csv,American_tram,3,3
+S0055,American_tram (25)_IQA_Experiment.csv,American_tram,3,1
+S0056,American_tram (15)_IQA_Experiment.csv,American_tram,3,2
+S0057,American_tram (1)_IQA_Experiment.csv,American_tram,4,0
+S0058,American_tram (45)_IQA_Experiment.csv,American_tram,4,1
+S0059,American_tram (17)_IQA_Experiment.csv,American_tram,4,1
+S0060,American_tram (49)_IQA_Experiment.csv,American_tram,4,2
+S0061,American_tram (28)_IQA_Experiment.csv,American_tram,4,0
+S0062,American_tram (16)_IQA_Experiment.csv,American_tram,4,4
+S0063,American_tram (14)_IQA_Experiment.csv,American_tram,4,4
+S0064,American_tram (47)_IQA_Experiment.csv,American_tram,5,2
+S0065,American_tram (43)_IQA_Experiment.csv,American_tram,5,0
+S0066,American_tram (18)_IQA_Experiment.csv,American_tram,5,4
+S0067,American_tram (19)_IQA_Experiment.csv,American_tram,5,4
+S0068,American_tram (27)_IQA_Experiment.csv,American_tram,5,3
+S0069,American_tram (12)_IQA_Experiment.csv,American_tram,5,0
+S0070,American_tram (31)_IQA_Experiment.csv,American_tram,5,0
+S0071,British_trains (38)_IQA_Experiment.csv,British_trains,1,2
+S0072,British_trains (29)_IQA_Experiment.csv,British_trains,1,0
+S0073,British_trains (16)_IQA_Experiment.csv,British_trains,1,0
+S0074,British_trains (40)_IQA_Experiment.csv,British_trains,1,0
+S0075,British_trains (8)_IQA_Experiment.csv,British_trains,1,2
+S0076,British_trains (39)_IQA_Experiment.csv,British_trains,1,4
+S0077,British_trains (45)_IQA_Experiment.csv,British_trains,1,0
+S0078,British_trains (31)_IQA_Experiment.csv,British_trains,2,1
+S0079,British_trains (24)_IQA_Experiment.csv,British_trains,2,1
+S0080,British_trains (7)_IQA_Experiment.csv,British_trains,2,2
+S0081,British_trains (17)_IQA_Experiment.csv,British_trains,2,1
+S0082,British_trains (13)_IQA_Experiment.csv,British_trains,2,4
+S0083,British_trains (46)_IQA_Experiment.csv,British_trains,2,0
+S0084,British_trains (26)_IQA_Experiment.csv,British_trains,2,4
+S0085,British_trains (37)_IQA_Experiment.csv,British_trains,3,2
+S0086,British_trains (43)_IQA_Experiment.csv,British_trains,3,3
+S0087,British_trains (14)_IQA_Experiment.csv,British_trains,3,1
+S0088,British_trains (4)_IQA_Experiment.csv,British_trains,3,4
+S0089,British_trains (35)_IQA_Experiment.csv,British_trains,3,4
+S0090,British_trains (32)_IQA_Experiment.csv,British_trains,3,0
+S0091,British_trains (1)_IQA_Experiment.csv,British_trains,3,2
+S0092,British_trains (10)_IQA_Experiment.csv,British_trains,4,3
+S0093,British_trains (15)_IQA_Experiment.csv,British_trains,4,4
+S0094,British_trains (42)_IQA_Experiment.csv,British_trains,4,3
+S0095,British_trains (25)_IQA_Experiment.csv,British_trains,4,2
+S0096,British_trains (21)_IQA_Experiment.csv,British_trains,4,3
+S0097,British_trains (48)_IQA_Experiment.csv,British_trains,4,3
+S0098,British_trains (30)_IQA_Experiment.csv,British_trains,4,3
+S0099,British_trains (27)_IQA_Experiment.csv,British_trains,5,1
+S0100,British_trains (12)_IQA_Experiment.csv,British_trains,5,1
+S0101,British_trains (11)_IQA_Experiment.csv,British_trains,5,1
+S0102,British_trains (6)_IQA_Experiment.csv,British_trains,5,0
+S0103,British_trains (33)_IQA_Experiment.csv,British_trains,5,3
+S0104,British_trains (2)_IQA_Experiment.csv,British_trains,5,2
+S0105,British_trains (23)_IQA_Experiment.csv,British_trains,5,4
+S0106,British_tramway  (27)_IQA_Experiment.csv,British_tramway,1,1
+S0107,British_tramway  (59)_IQA_Experiment.csv,British_tramway,1,2
+S0108,British_tramway  (4)_IQA_Experiment.csv,British_tramway,1,1
+S0109,British_tramway  (19)_IQA_Experiment.csv,British_tramway,1,2
+S0110,British_tramway  (24)_IQA_Experiment.csv,British_tramway,1,3
+S0111,British_tramway  (40)_IQA_Experiment.csv,British_tramway,1,1
+S0112,British_tramway  (17)_IQA_Experiment.csv,British_tramway,1,1
+S0113,British_tramway  (23)_IQA_Experiment.csv,British_tramway,2,4
+S0114,British_tramway  (3)_IQA_Experiment.csv,British_tramway,2,0
+S0115,British_tramway  (52)_IQA_Experiment.csv,British_tramway,2,4
+S0116,British_tramway  (37)_IQA_Experiment.csv,British_tramway,2,0
+S0117,British_tramway  (54)_IQA_Experiment.csv,British_tramway,2,3
+S0118,British_tramway  (6)_IQA_Experiment.csv,British_tramway,2,0
+S0119,British_tramway  (58)_IQA_Experiment.csv,British_tramway,2,3
+S0120,British_tramway  (18)_IQA_Experiment.csv,British_tramway,3,4
+S0121,British_tramway  (7)_IQA_Experiment.csv,British_tramway,3,0
+S0122,British_tramway  (38)_IQA_Experiment.csv,British_tramway,3,2
+S0123,British_tramway  (26)_IQA_Experiment.csv,British_tramway,3,1
+S0124,British_tramway  (10)_IQA_Experiment.csv,British_tramway,3,1
+S0125,British_tramway  (46)_IQA_Experiment.csv,British_tramway,3,3
+S0126,British_tramway  (47)_IQA_Experiment.csv,British_tramway,3,4
+S0127,British_tramway  (36)_IQA_Experiment.csv,British_tramway,4,3
+S0128,British_tramway  (5)_IQA_Experiment.csv,British_tramway,4,4
+S0129,British_tramway  (2)_IQA_Experiment.csv,British_tramway,4,0
+S0130,British_tramway  (11)_IQA_Experiment.csv,British_tramway,4,3
+S0131,British_tramway  (32)_IQA_Experiment.csv,British_tramway,4,0
+S0132,British_tramway  (13)_IQA_Experiment.csv,British_tramway,4,2
+S0133,British_tramway  (1)_IQA_Experiment.csv,British_tramway,4,2
+S0134,British_tramway  (22)_IQA_Experiment.csv,British_tramway,5,0
+S0135,British_tramway  (57)_IQA_Experiment.csv,British_tramway,5,4
+S0136,British_tramway  (25)_IQA_Experiment.csv,British_tramway,5,2
+S0137,British_tramway  (21)_IQA_Experiment.csv,British_tramway,5,3
+S0138,British_tramway  (29)_IQA_Experiment.csv,British_tramway,5,4
+S0139,British_tramway  (9)_IQA_Experiment.csv,British_tramway,5,2
+S0140,British_tramway  (30)_IQA_Experiment.csv,British_tramway,5,1
+S0141,Chinese_loco (2)_IQA_Experiment.csv,Chinese_loco,1,1
+S0142,Chinese_loco (132)_IQA_Experiment.csv,Chinese_loco,1,4
+S0143,Chinese_loco (101)_IQA_Experiment.csv,Chinese_loco,1,1
+S0144,Chinese_loco (35)_IQA_Experiment.csv,Chinese_loco,1,1
+S0145,Chinese_loco (65)_IQA_Experiment.csv,Chinese_loco,1,4
+S0146,Chinese_loco (111)_IQA_Experiment.csv,Chinese_loco,1,1
+S0147,Chinese_loco (195)_IQA_Experiment.csv,Chinese_loco,1,2
+S0148,Chinese_loco (178)_IQA_Experiment.csv,Chinese_loco,2,2
+S0149,Chinese_loco (164)_IQA_Experiment.csv,Chinese_loco,2,4
+S0150,Chinese_loco (140)_IQA_Experiment.csv,Chinese_loco,2,3
+S0151,Chinese_loco (59)_IQA_Experiment.csv,Chinese_loco,2,4
+S0152,Chinese_loco (158)_IQA_Experiment.csv,Chinese_loco,2,0
+S0153,Chinese_loco (61)_IQA_Experiment.csv,Chinese_loco,2,4
+S0154,Chinese_loco (146)_IQA_Experiment.csv,Chinese_loco,2,2
+S0155,Chinese_loco (162)_IQA_Experiment.csv,Chinese_loco,3,0
+S0156,Chinese_loco (26)_IQA_Experiment.csv,Chinese_loco,3,4
+S0157,Chinese_loco (129)_IQA_Experiment.csv,Chinese_loco,3,0
+S0158,Chinese_loco (73)_IQA_Experiment.csv,Chinese_loco,3,2
+S0159,Chinese_loco (188)_IQA_Experiment.csv,Chinese_loco,3,0
+S0160,Chinese_loco (66)_IQA_Experiment.csv,Chinese_loco,3,0
+S0161,Chinese_loco (114)_IQA_Experiment.csv,Chinese_loco,3,4
+S0162,Chinese_loco (106)_IQA_Experiment.csv,Chinese_loco,4,3
+S0163,Chinese_loco (182)_IQA_Experiment.csv,Chinese_loco,4,3
+S0164,Chinese_loco (135)_IQA_Experiment.csv,Chinese_loco,4,1
+S0165,Chinese_loco (1)_IQA_Experiment.csv,Chinese_loco,4,0
+S0166,Chinese_loco (199)_IQA_Experiment.csv,Chinese_loco,4,3
+S0167,Chinese_loco (145)_IQA_Experiment.csv,Chinese_loco,4,2
+S0168,Chinese_loco (96)_IQA_Experiment.csv,Chinese_loco,4,1
+S0169,Chinese_loco (9)_IQA_Experiment.csv,Chinese_loco,5,2
+S0170,Chinese_loco (76)_IQA_Experiment.csv,Chinese_loco,5,0
+S0171,Chinese_loco (47)_IQA_Experiment.csv,Chinese_loco,5,3
+S0172,Chinese_loco (92)_IQA_Experiment.csv,Chinese_loco,5,3
+S0173,Chinese_loco (159)_IQA_Experiment.csv,Chinese_loco,5,3
+S0174,Chinese_loco (136)_IQA_Experiment.csv,Chinese_loco,5,2
+S0175,Chinese_loco (86)_IQA_Experiment.csv,Chinese_loco,5,1
+S0176,body_img_1456_IQA_Experiment.csv,body_img,1,4
+S0177,body_img_0502_IQA_Experiment.csv,body_img,1,0
+S0178,body_img_0744_IQA_Experiment.csv,body_img,1,3
+S0179,body_img_0069_IQA_Experiment.csv,body_img,1,2
+S0180,body_img_1298_IQA_Experiment.csv,body_img,1,2
+S0181,body_img_0607_IQA_Experiment.csv,body_img,1,2
+S0182,body_img_0927_IQA_Experiment.csv,body_img,1,1
+S0183,body_img_0262_IQA_Experiment.csv,body_img,1,1
+S0184,body_img_0355_IQA_Experiment.csv,body_img,2,4
+S0185,body_img_0933_IQA_Experiment.csv,body_img,2,1
+S0186,body_img_1160_IQA_Experiment.csv,body_img,2,3
+S0187,body_img_0926_IQA_Experiment.csv,body_img,2,2
+S0188,body_img_0104_IQA_Experiment.csv,body_img,2,4
+S0189,body_img_1424_IQA_Experiment.csv,body_img,2,3
+S0190,body_img_1162_IQA_Experiment.csv,body_img,2,1
+S0191,body_img_0528_IQA_Experiment.csv,body_img,2,0
+S0192,body_img_0668_IQA_Experiment.csv,body_img,3,0
+S0193,body_img_1516_IQA_Experiment.csv,body_img,3,2
+S0194,body_img_0551_IQA_Experiment.csv,body_img,3,1
+S0195,body_img_0127_IQA_Experiment.csv,body_img,3,1
+S0196,body_img_0409_IQA_Experiment.csv,body_img,3,1
+S0197,body_img_1204_IQA_Experiment.csv,body_img,3,4
+S0198,body_img_0654_IQA_Experiment.csv,body_img,3,0
+S0199,body_img_0174_IQA_Experiment.csv,body_img,3,2
+S0200,body_img_1392_IQA_Experiment.csv,body_img,4,3
+S0201,body_img_0236_IQA_Experiment.csv,body_img,4,4
+S0202,body_img_0945_IQA_Experiment.csv,body_img,4,0
+S0203,body_img_0902_IQA_Experiment.csv,body_img,4,0
+S0204,body_img_1470_IQA_Experiment.csv,body_img,4,4
+S0205,body_img_1466_IQA_Experiment.csv,body_img,4,3
+S0206,body_img_0408_IQA_Experiment.csv,body_img,4,3
+S0207,body_img_0644_IQA_Experiment.csv,body_img,4,2
+S0208,body_img_0093_IQA_Experiment.csv,body_img,5,3
+S0209,body_img_1172_IQA_Experiment.csv,body_img,5,3
+S0210,body_img_0354_IQA_Experiment.csv,body_img,5,2
+S0211,body_img_1480_IQA_Experiment.csv,body_img,5,0
+S0212,body_img_0554_IQA_Experiment.csv,body_img,5,0
+S0213,body_img_0884_IQA_Experiment.csv,body_img,5,4
+S0214,body_img_1442_IQA_Experiment.csv,body_img,5,4
+S0215,body_img_1344_IQA_Experiment.csv,body_img,5,1
+S0216,cjdc_271_IQA_Experiment.csv,cjdc,1,0
+S0217,cjdc_219_IQA_Experiment.csv,cjdc,1,0
+S0218,cjdc_286_IQA_Experiment.csv,cjdc,1,0
+S0219,cjdc_224_IQA_Experiment.csv,cjdc,1,4
+S0220,cjdc_199_IQA_Experiment.csv,cjdc,1,2
+S0221,cjdc_147_IQA_Experiment.csv,cjdc,1,2
+S0222,cjdc_275_IQA_Experiment.csv,cjdc,1,1
+S0223,cjdc_247_IQA_Experiment.csv,cjdc,2,0
+S0224,cjdc_240_IQA_Experiment.csv,cjdc,2,4
+S0225,cjdc_269_IQA_Experiment.csv,cjdc,2,3
+S0226,cjdc_113_IQA_Experiment.csv,cjdc,2,2
+S0227,cjdc_139_IQA_Experiment.csv,cjdc,2,3
+S0228,cjdc_150_IQA_Experiment.csv,cjdc,2,2
+S0229,cjdc_122_IQA_Experiment.csv,cjdc,2,4
+S0230,cjdc_272_IQA_Experiment.csv,cjdc,3,3
+S0231,cjdc_155_IQA_Experiment.csv,cjdc,3,2
+S0232,cjdc_166_IQA_Experiment.csv,cjdc,3,0
+S0233,cjdc_249_IQA_Experiment.csv,cjdc,3,1
+S0234,cjdc_179_IQA_Experiment.csv,cjdc,3,2
+S0235,cjdc_63_IQA_Experiment.csv,cjdc,3,1
+S0236,cjdc_21_IQA_Experiment.csv,cjdc,3,1
+S0237,cjdc_273_IQA_Experiment.csv,cjdc,4,1
+S0238,cjdc_100_IQA_Experiment.csv,cjdc,4,0
+S0239,cjdc_148_IQA_Experiment.csv,cjdc,4,1
+S0240,cjdc_167_IQA_Experiment.csv,cjdc,4,4
+S0241,cjdc_229_IQA_Experiment.csv,cjdc,4,4
+S0242,cjdc_143_IQA_Experiment.csv,cjdc,4,3
+S0243,cjdc_87_IQA_Experiment.csv,cjdc,4,3
+S0244,cjdc_109_IQA_Experiment.csv,cjdc,5,2
+S0245,cjdc_146_IQA_Experiment.csv,cjdc,5,4
+S0246,cjdc_266_IQA_Experiment.csv,cjdc,5,3
+S0247,cjdc_228_IQA_Experiment.csv,cjdc,5,3
+S0248,cjdc_254_IQA_Experiment.csv,cjdc,5,4
+S0249,cjdc_262_IQA_Experiment.csv,cjdc,5,1
+S0250,cjdc_178_IQA_Experiment.csv,cjdc,5,0
+S0251,gsdc_295_IQA_Experiment.csv,gsdc,1,2
+S0252,gsdc_306_IQA_Experiment.csv,gsdc,1,3
+S0253,gsdc_161_IQA_Experiment.csv,gsdc,1,4
+S0254,gsdc_147_IQA_Experiment.csv,gsdc,1,4
+S0255,gsdc_211_IQA_Experiment.csv,gsdc,1,3
+S0256,gsdc_271_IQA_Experiment.csv,gsdc,1,1
+S0257,gsdc_227_IQA_Experiment.csv,gsdc,1,3
+S0258,gsdc_287_IQA_Experiment.csv,gsdc,2,1
+S0259,gsdc_17_IQA_Experiment.csv,gsdc,2,4
+S0260,gsdc_311_IQA_Experiment.csv,gsdc,2,0
+S0261,gsdc_276_IQA_Experiment.csv,gsdc,2,1
+S0262,gsdc_233_IQA_Experiment.csv,gsdc,2,4
+S0263,gsdc_34_IQA_Experiment.csv,gsdc,2,3
+S0264,gsdc_315_IQA_Experiment.csv,gsdc,2,0
+S0265,gsdc_28_IQA_Experiment.csv,gsdc,3,0
+S0266,gsdc_250_IQA_Experiment.csv,gsdc,3,2
+S0267,gsdc_14_IQA_Experiment.csv,gsdc,3,4
+S0268,gsdc_122_IQA_Experiment.csv,gsdc,3,3
+S0269,gsdc_278_IQA_Experiment.csv,gsdc,3,2
+S0270,gsdc_104_IQA_Experiment.csv,gsdc,3,0
+S0271,gsdc_171_IQA_Experiment.csv,gsdc,3,2
+S0272,gsdc_221_IQA_Experiment.csv,gsdc,4,1
+S0273,gsdc_141_IQA_Experiment.csv,gsdc,4,1
+S0274,gsdc_124_IQA_Experiment.csv,gsdc,4,0
+S0275,gsdc_42_IQA_Experiment.csv,gsdc,4,4
+S0276,gsdc_262_IQA_Experiment.csv,gsdc,4,3
+S0277,gsdc_180_IQA_Experiment.csv,gsdc,4,1
+S0278,gsdc_54_IQA_Experiment.csv,gsdc,4,0
+S0279,gsdc_280_IQA_Experiment.csv,gsdc,5,2
+S0280,gsdc_313_IQA_Experiment.csv,gsdc,5,3
+S0281,gsdc_37_IQA_Experiment.csv,gsdc,5,0
+S0282,gsdc_68_IQA_Experiment.csv,gsdc,5,1
+S0283,gsdc_10_IQA_Experiment.csv,gsdc,5,4
+S0284,gsdc_38_IQA_Experiment.csv,gsdc,5,2
+S0285,gsdc_49_IQA_Experiment.csv,gsdc,5,2
+S0286,hct_74_IQA_Experiment.csv,hct,1,4
+S0287,hct_91_IQA_Experiment.csv,hct,1,4
+S0288,hct_222_IQA_Experiment.csv,hct,1,0
+S0289,hct_185_IQA_Experiment.csv,hct,1,4
+S0290,hct_237_IQA_Experiment.csv,hct,1,1
+S0291,hct_52_IQA_Experiment.csv,hct,1,3
+S0292,hct_83_IQA_Experiment.csv,hct,1,2
+S0293,hct_183_IQA_Experiment.csv,hct,2,0
+S0294,hct_408_IQA_Experiment.csv,hct,2,1
+S0295,hct_18_IQA_Experiment.csv,hct,2,3
+S0296,hct_137_IQA_Experiment.csv,hct,2,2
+S0297,hct_78_IQA_Experiment.csv,hct,2,1
+S0298,hct_47_IQA_Experiment.csv,hct,2,0
+S0299,hct_123_IQA_Experiment.csv,hct,2,1
+S0300,hct_150_IQA_Experiment.csv,hct,3,2
+S0301,hct_254_IQA_Experiment.csv,hct,3,4
+S0302,hct_132_IQA_Experiment.csv,hct,3,1
+S0303,hct_338_IQA_Experiment.csv,hct,3,2
+S0304,hct_160_IQA_Experiment.csv,hct,3,1
+S0305,hct_30_IQA_Experiment.csv,hct,3,1
+S0306,hct_166_IQA_Experiment.csv,hct,3,3
+S0307,hct_94_IQA_Experiment.csv,hct,4,0
+S0308,hct_39_IQA_Experiment.csv,hct,4,0
+S0309,hct_207_IQA_Experiment.csv,hct,4,3
+S0310,hct_128_IQA_Experiment.csv,hct,4,2
+S0311,hct_63_IQA_Experiment.csv,hct,4,3
+S0312,hct_1_IQA_Experiment.csv,hct,4,0
+S0313,hct_226_IQA_Experiment.csv,hct,4,4
+S0314,hct_165_IQA_Experiment.csv,hct,5,4
+S0315,hct_71_IQA_Experiment.csv,hct,5,0
+S0316,hct_393_IQA_Experiment.csv,hct,5,2
+S0317,hct_75_IQA_Experiment.csv,hct,5,2
+S0318,hct_64_IQA_Experiment.csv,hct,5,4
+S0319,hct_235_IQA_Experiment.csv,hct,5,3
+S0320,hct_228_IQA_Experiment.csv,hct,5,3
+S0321,lphc_93_IQA_Experiment.csv,lphc,1,3
+S0322,lphc_173_IQA_Experiment.csv,lphc,1,0
+S0323,lphc_197_IQA_Experiment.csv,lphc,1,1
+S0324,lphc_30_IQA_Experiment.csv,lphc,1,2
+S0325,lphc_50_IQA_Experiment.csv,lphc,1,0
+S0326,lphc_26_IQA_Experiment.csv,lphc,1,1
+S0327,lphc_28_IQA_Experiment.csv,lphc,1,3
+S0328,lphc_132_IQA_Experiment.csv,lphc,2,1
+S0329,lphc_163_IQA_Experiment.csv,lphc,2,0
+S0330,lphc_158_IQA_Experiment.csv,lphc,2,4
+S0331,lphc_238_IQA_Experiment.csv,lphc,2,0
+S0332,lphc_144_IQA_Experiment.csv,lphc,2,2
+S0333,lphc_190_IQA_Experiment.csv,lphc,2,4
+S0334,lphc_34_IQA_Experiment.csv,lphc,2,1
+S0335,lphc_4_IQA_Experiment.csv,lphc,3,2
+S0336,lphc_121_IQA_Experiment.csv,lphc,3,4
+S0337,lphc_246_IQA_Experiment.csv,lphc,3,3
+S0338,lphc_102_IQA_Experiment.csv,lphc,3,2
+S0339,lphc_199_IQA_Experiment.csv,lphc,3,3
+S0340,lphc_82_IQA_Experiment.csv,lphc,3,0
+S0341,lphc_1_IQA_Experiment.csv,lphc,3,4
+S0342,lphc_165_IQA_Experiment.csv,lphc,4,4
+S0343,lphc_70_IQA_Experiment.csv,lphc,4,3
+S0344,lphc_111_IQA_Experiment.csv,lphc,4,1
+S0345,lphc_33_IQA_Experiment.csv,lphc,4,0
+S0346,lphc_62_IQA_Experiment.csv,lphc,4,2
+S0347,lphc_49_IQA_Experiment.csv,lphc,4,1
+S0348,lphc_27_IQA_Experiment.csv,lphc,4,4
+S0349,lphc_120_IQA_Experiment.csv,lphc,5,3
+S0350,lphc_137_IQA_Experiment.csv,lphc,5,2
+S0351,lphc_83_IQA_Experiment.csv,lphc,5,4
+S0352,lphc_101_IQA_Experiment.csv,lphc,5,0
+S0353,lphc_130_IQA_Experiment.csv,lphc,5,1
+S0354,lphc_10_IQA_Experiment.csv,lphc,5,2
+S0355,lphc_66_IQA_Experiment.csv,lphc,5,3
+S0356,pylk_142_IQA_Experiment.csv,pylk,1,4
+S0357,pylk_240_IQA_Experiment.csv,pylk,1,3
+S0358,pylk_212_IQA_Experiment.csv,pylk,1,3
+S0359,pylk_143_IQA_Experiment.csv,pylk,1,1
+S0360,pylk_130_IQA_Experiment.csv,pylk,1,2
+S0361,pylk_28_IQA_Experiment.csv,pylk,1,4
+S0362,pylk_200_IQA_Experiment.csv,pylk,1,3
+S0363,pylk_255_IQA_Experiment.csv,pylk,2,2
+S0364,pylk_221_IQA_Experiment.csv,pylk,2,1
+S0365,pylk_173_IQA_Experiment.csv,pylk,2,0
+S0366,pylk_24_IQA_Experiment.csv,pylk,2,0
+S0367,pylk_107_IQA_Experiment.csv,pylk,2,0
+S0368,pylk_74_IQA_Experiment.csv,pylk,2,2
+S0369,pylk_23_IQA_Experiment.csv,pylk,2,1
+S0370,pylk_145_IQA_Experiment.csv,pylk,3,4
+S0371,pylk_44_IQA_Experiment.csv,pylk,3,3
+S0372,pylk_8_IQA_Experiment.csv,pylk,3,1
+S0373,pylk_144_IQA_Experiment.csv,pylk,3,2
+S0374,pylk_18_IQA_Experiment.csv,pylk,3,1
+S0375,pylk_243_IQA_Experiment.csv,pylk,3,2
+S0376,pylk_32_IQA_Experiment.csv,pylk,3,2
+S0377,pylk_57_IQA_Experiment.csv,pylk,4,4
+S0378,pylk_188_IQA_Experiment.csv,pylk,4,0
+S0379,pylk_15_IQA_Experiment.csv,pylk,4,4
+S0380,pylk_7_IQA_Experiment.csv,pylk,4,1
+S0381,pylk_92_IQA_Experiment.csv,pylk,4,2
+S0382,pylk_158_IQA_Experiment.csv,pylk,4,0
+S0383,pylk_205_IQA_Experiment.csv,pylk,4,0
+S0384,pylk_207_IQA_Experiment.csv,pylk,5,3
+S0385,pylk_242_IQA_Experiment.csv,pylk,5,4
+S0386,pylk_187_IQA_Experiment.csv,pylk,5,4
+S0387,pylk_120_IQA_Experiment.csv,pylk,5,1
+S0388,pylk_34_IQA_Experiment.csv,pylk,5,3
+S0389,pylk_196_IQA_Experiment.csv,pylk,5,0
+S0390,pylk_157_IQA_Experiment.csv,pylk,5,3
+S0391,tklk_124_IQA_Experiment.csv,tklk,1,1
+S0392,tklk_137_IQA_Experiment.csv,tklk,1,2
+S0393,tklk_146_IQA_Experiment.csv,tklk,1,0
+S0394,tklk_17_IQA_Experiment.csv,tklk,1,4
+S0395,tklk_105_IQA_Experiment.csv,tklk,1,4
+S0396,tklk_144_IQA_Experiment.csv,tklk,1,4
+S0397,tklk_112_IQA_Experiment.csv,tklk,2,1
+S0398,tklk_133_IQA_Experiment.csv,tklk,2,0
+S0399,tklk_116_IQA_Experiment.csv,tklk,2,1
+S0400,tklk_152_IQA_Experiment.csv,tklk,2,0
+S0401,tklk_13_IQA_Experiment.csv,tklk,2,3
+S0402,tklk_139_IQA_Experiment.csv,tklk,2,1
+S0403,tklk_132_IQA_Experiment.csv,tklk,3,4
+S0404,tklk_119_IQA_Experiment.csv,tklk,3,4
+S0405,tklk_170_IQA_Experiment.csv,tklk,3,0
+S0406,tklk_123_IQA_Experiment.csv,tklk,3,3
+S0407,tklk_129_IQA_Experiment.csv,tklk,3,3
+S0408,tklk_131_IQA_Experiment.csv,tklk,3,1
+S0409,tklk_104_IQA_Experiment.csv,tklk,4,3
+S0410,tklk_100_IQA_Experiment.csv,tklk,4,2
+S0411,tklk_142_IQA_Experiment.csv,tklk,4,0
+S0412,tklk_113_IQA_Experiment.csv,tklk,4,2
+S0413,tklk_10_IQA_Experiment.csv,tklk,4,2
+S0414,tklk_143_IQA_Experiment.csv,tklk,4,1
+S0415,tklk_106_IQA_Experiment.csv,tklk,5,0
+S0416,tklk_117_IQA_Experiment.csv,tklk,5,2
+S0417,tklk_118_IQA_Experiment.csv,tklk,5,4
+S0418,tklk_156_IQA_Experiment.csv,tklk,5,3
+S0419,tklk_169_IQA_Experiment.csv,tklk,5,2
+S0420,tklk_122_IQA_Experiment.csv,tklk,5,3
