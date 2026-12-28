@@ -91,3 +91,11 @@ The packaged `results/` and `data/domain_transfer/` files are the exact outputs 
 ## Contact
 
 Corresponding author: Guanghui Huang, Chongqing University, `hgh@cqu.edu.cn`.
+
+## Fine-tuning / few-shot / pilot scripts (v5)
+
+- `code/finetune_baselines/`: fine-tuning scripts for TOPIQ-NR, MUSIQ, NIMA and few-shot/TT-NSD/MTFD/multi-view pilots.
+- `results/finetune/`: 5-fold OOF fine-tuned baseline metrics and paired bootstrap (seed 20261222).
+- `results/fewshot/`: 10%/25% label-efficiency comparison.
+- `results/pilots/`: pilot summaries.
+- Model weights must be placed in the local cache; see each script's `_env.py`; pretrained weights are not redistributed.
